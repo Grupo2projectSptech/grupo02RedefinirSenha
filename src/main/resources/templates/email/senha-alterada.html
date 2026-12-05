@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Sua senha foi alterada</title>
+</head>
+<body style="margin:0;padding:0;background:#f2f5f7;font-family:'Outfit',Segoe UI,Helvetica,Arial,sans-serif;color:#14213D;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2f5f7;padding:32px 12px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
+
+          <tr>
+            <td style="background:#14213D;padding:28px 32px;" align="left">
+              <table role="presentation" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td style="padding-right:14px;">
+                    <img src="cid:logo" width="48" height="46" alt="Outlet Party" style="display:block;border:0;border-radius:10px;">
+                  </td>
+                  <td style="font-family:'Bricolage Grotesque',Segoe UI,Helvetica,Arial,sans-serif;font-size:22px;font-weight:800;line-height:1.1;color:#f7f9fa;">
+                    Outlet <span style="color:#FCA311;">Party</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr><td style="height:4px;background:#FCA311;line-height:4px;font-size:0;">&nbsp;</td></tr>
+
+          <tr>
+            <td style="padding:36px 32px 8px 32px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom:18px;">
+                <tr>
+                  <td style="background:#e3f6ee;color:#1a9e68;font-size:13px;font-weight:600;padding:6px 12px;border-radius:20px;">
+                    &#10003; Senha alterada
+                  </td>
+                </tr>
+              </table>
+              <h1 style="margin:0 0 12px 0;font-family:'Bricolage Grotesque',Segoe UI,Helvetica,Arial,sans-serif;font-size:24px;font-weight:800;color:#14213D;">
+                Tudo certo, <span th:text="${nome}">Fulano</span>!
+              </h1>
+              <p style="margin:0 0 24px 0;font-size:15px;line-height:1.6;color:#2d4a5e;">
+                A senha da sua conta Outlet Party foi alterada em
+                <strong style="color:#14213D;" th:text="${quando}">01/01/2026 às 10:00</strong>.
+                Use a nova senha no próximo login.
+              </p>
+            </td>
+          </tr>
+
+          <tr>
+            <td align="center" style="padding:0 32px 8px 32px;">
+              <table role="presentation" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td style="background:#FCA311;border-radius:10px;">
+                    <a th:href="${frontUrl}" href="#"
+                       style="display:inline-block;padding:14px 32px;font-size:15px;font-weight:700;color:#14213D;text-decoration:none;">
+                      Ir para o login
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:28px 32px 32px 32px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#fdecee;border-left:4px solid #d42b40;border-radius:8px;">
+                <tr>
+                  <td style="padding:14px 16px;font-size:13.5px;line-height:1.6;color:#2d4a5e;">
+                    <strong style="color:#d42b40;">Não foi você?</strong> Fale com o administrador do sistema imediatamente
+                    e peça a redefinição da sua senha.
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="background:#e8edf2;padding:18px 32px;font-size:12px;line-height:1.5;color:#7a99aa;" align="center">
+              Outlet Party · Gestão de vendas e estoque<br>
+              Este é um e-mail automático, não responda.
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

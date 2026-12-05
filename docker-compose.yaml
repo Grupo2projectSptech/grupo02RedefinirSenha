@@ -1,0 +1,13 @@
+# Ambiente LOCAL do microsserviço (rodando pela IDE na porta 8081).
+# O MySQL e o Redis são os do backend: suba antes o backend/docker-compose.yaml
+# do grupo02Backend (MySQL em 3306, Redis em 6379).
+#
+# Aqui sobe só o Mailpit, uma caixa de e-mail falsa para ver os e-mails:
+#   docker compose up -d
+#   http://localhost:8025   ← os e-mails enviados aparecem aqui
+services:
+  mailpit:
+    image: axllent/mailpit:latest
+    ports:
+      - "1025:1025"   # SMTP
+      - "8025:8025"   # Interface web

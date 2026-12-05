@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Código para redefinir sua senha</title>
+</head>
+<!-- Cores do Outlet Party (frontend/src/index.css):
+     azul-marinho #14213D · laranja #FCA311 · âmbar #FFBA42 · azul #00537A · fundo #f2f5f7
+     E-mail usa tabelas e estilos inline porque Gmail/Outlook ignoram CSS externo. -->
+<body style="margin:0;padding:0;background:#f2f5f7;font-family:'Outfit',Segoe UI,Helvetica,Arial,sans-serif;color:#14213D;">
+  <span style="display:none;max-height:0;overflow:hidden;opacity:0;" th:text="|Seu código é ${codigo}. Ele vale por ${minutos} minutos.|">Seu código</span>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2f5f7;padding:32px 12px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
+
+          <!-- Cabeçalho -->
+          <tr>
+            <td style="background:#14213D;padding:28px 32px;" align="left">
+              <table role="presentation" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td style="padding-right:14px;">
+                    <img src="cid:logo" width="48" height="46" alt="Outlet Party" style="display:block;border:0;border-radius:10px;">
+                  </td>
+                  <td style="font-family:'Bricolage Grotesque',Segoe UI,Helvetica,Arial,sans-serif;font-size:22px;font-weight:800;line-height:1.1;color:#f7f9fa;">
+                    Outlet <span style="color:#FCA311;">Party</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr><td style="height:4px;background:#FCA311;line-height:4px;font-size:0;">&nbsp;</td></tr>
+
+          <!-- Corpo -->
+          <tr>
+            <td style="padding:36px 32px 8px 32px;">
+              <h1 style="margin:0 0 12px 0;font-family:'Bricolage Grotesque',Segoe UI,Helvetica,Arial,sans-serif;font-size:24px;font-weight:800;color:#14213D;">
+                Redefinição de senha
+              </h1>
+              <p style="margin:0 0 8px 0;font-size:15px;line-height:1.6;color:#2d4a5e;">
+                Olá, <strong th:text="${nome}" style="color:#14213D;">Fulano</strong>!
+              </p>
+              <p style="margin:0 0 24px 0;font-size:15px;line-height:1.6;color:#2d4a5e;">
+                Recebemos um pedido para redefinir a senha da sua conta. Use o código abaixo na tela de recuperação:
+              </p>
+            </td>
+          </tr>
+
+          <!-- Código -->
+          <tr>
+            <td align="center" style="padding:0 32px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" style="background:#14213D;border-radius:12px;border:2px solid #FCA311;">
+                <tr>
+                  <td style="padding:20px 36px;font-family:'Courier New',Consolas,monospace;font-size:38px;font-weight:700;letter-spacing:12px;color:#FFBA42;text-align:center;"
+                      th:text="${codigo}">123456</td>
+                </tr>
+              </table>
+              <p style="margin:14px 0 0 0;font-size:13px;color:#7a99aa;">
+                Válido por <strong style="color:#00537A;" th:text="|${minutos} minutos|">15 minutos</strong> · uso único
+              </p>
+            </td>
+          </tr>
+
+          <!-- Aviso -->
+          <tr>
+            <td style="padding:28px 32px 32px 32px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:rgba(252,163,17,0.10);background-color:#fff6e6;border-left:4px solid #FCA311;border-radius:8px;">
+                <tr>
+                  <td style="padding:14px 16px;font-size:13.5px;line-height:1.6;color:#2d4a5e;">
+                    <strong style="color:#14213D;">Não foi você?</strong> Ignore este e-mail: sua senha continua a mesma.
+                    Nunca compartilhe este código. A equipe do Outlet Party nunca pede o código por telefone ou mensagem.
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Rodapé -->
+          <tr>
+            <td style="background:#e8edf2;padding:18px 32px;font-size:12px;line-height:1.5;color:#7a99aa;" align="center">
+              Outlet Party · Gestão de vendas e estoque<br>
+              Este é um e-mail automático, não responda.
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
